@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "tiers": [
   1
  ],
@@ -51,7 +51,7 @@
    ],
    "matched": 5,
    "errors": [],
-   "total": 306
+   "total": 300
   },
   "morgan-stanley": {
    "name": "Morgan Stanley",
@@ -128,9 +128,9 @@
    "sources": [
     "htmllist:None/None"
    ],
-   "matched": 8,
+   "matched": 9,
    "errors": [],
-   "total": 89,
+   "total": 93,
    "sample": [
     "2027 Global Advisory Long Term Internship - Singapore",
     "Global Advisory - Spain - Madrid - Graduate 2027",
@@ -154,7 +154,7 @@
    ],
    "matched": 4,
    "errors": [],
-   "total": 170
+   "total": 164
   },
   "evercore": {
    "name": "Evercore",
@@ -302,7 +302,7 @@
    ],
    "matched": 4,
    "errors": [],
-   "total": 126
+   "total": 125
   },
   "apollo-global-management": {
    "name": "Apollo Global Management",
@@ -337,7 +337,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 14
+   "total": 15
   },
   "brookfield-asset-management": {
    "name": "Brookfield Asset Management",
@@ -394,9 +394,10 @@
    "sources": [
     "workday:blueowl.wd1.myworkdayjobs.com/blueowl"
    ],
-   "matched": 2,
-   "errors": [],
-   "total": 48
+   "matched": 0,
+   "errors": [
+    "workday:blueowl.wd1.myworkdayjobs.com/blueowl: HTTPError 429 Client Error: Too Many Requests for url: https://blueowl.wd1.myworkdayjobs.com/wday/cxs/blueowl/blueowl/jobs"
+   ]
   },
   "hps-investment-partners": {
    "name": "HPS Investment Partners",
@@ -421,17 +422,18 @@
     "workday:sixthstreet.wd1.myworkdayjobs.com/sixthstreetcareers"
    ],
    "matched": 0,
-   "errors": [],
-   "total": 19
+   "errors": [
+    "workday:sixthstreet.wd1.myworkdayjobs.com/sixthstreetcareers: HTTPError 429 Client Error: Too Many Requests for url: https://sixthstreet.wd1.myworkdayjobs.com/wday/cxs/sixthstreet/sixthstreetc"
+   ]
   },
   "antin-infrastructure-partners": {
    "name": "Antin Infrastructure Partners",
    "sources": [
     "teamtailor:antininfrastructurepartners-1655458195"
    ],
-   "matched": 1,
+   "matched": 0,
    "errors": [],
-   "total": 2
+   "total": 1
   },
   "infravia-capital-partners": {
    "name": "InfraVia Capital Partners",
