@@ -1,5 +1,5 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "tiers": [
   1
  ],
@@ -49,9 +49,9 @@
    "sources": [
     "oracle:jpmc.fa.oraclecloud.com/CX_1001"
    ],
-   "matched": 5,
+   "matched": 6,
    "errors": [],
-   "total": 300
+   "total": 321
   },
   "morgan-stanley": {
    "name": "Morgan Stanley",
@@ -130,7 +130,7 @@
    ],
    "matched": 9,
    "errors": [],
-   "total": 93,
+   "total": 95,
    "sample": [
     "2027 Global Advisory Long Term Internship - Singapore",
     "Global Advisory - Spain - Madrid - Graduate 2027",
@@ -154,7 +154,7 @@
    ],
    "matched": 4,
    "errors": [],
-   "total": 164
+   "total": 166
   },
   "evercore": {
    "name": "Evercore",
@@ -302,7 +302,7 @@
    ],
    "matched": 4,
    "errors": [],
-   "total": 125
+   "total": 128
   },
   "apollo-global-management": {
    "name": "Apollo Global Management",
@@ -337,7 +337,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 15
+   "total": 17
   },
   "brookfield-asset-management": {
    "name": "Brookfield Asset Management",
@@ -467,7 +467,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 7
+   "total": 5
   },
   "global-infrastructure-partners-blackrock": {
    "name": "Global Infrastructure Partners — BlackRock",
@@ -492,7 +492,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 5
+   "total": 4
   },
   "vauban-infrastructure-partners": {
    "name": "Vauban Infrastructure Partners",

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02T07:42:29Z",
- "count": 18,
+ "generated": "2026-12-03T07:46:40Z",
+ "count": 19,
  "jobs": [
   {
    "title": "2027 Asset Management Investments - Equities - Analyst Training Program - London",
@@ -35,6 +35,22 @@
    "startHints": []
   },
   {
+   "title": "Asset Management Recruiting - Analyst",
+   "location": "Jersey City, NJ, United States | New York, NY, United States",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813423",
+   "posted": "2026-12-02",
+   "description": "Source exceptional talent and deliver market insights to support front-office hiring across Asset Management.",
+   "firm": "J.P. Morgan",
+   "firmId": "j-p-morgan",
+   "category": "Banques",
+   "tier": 1,
+   "ats": "oracle",
+   "city": "New York",
+   "id": "66dcb3996a69",
+   "firstSeen": "2026-12-03",
+   "startHints": []
+  },
+  {
    "title": "CIB Sponsorships and Tickets Analyst",
    "location": "New York, NY, United States",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810499",
@@ -51,6 +67,22 @@
    "startHints": []
   },
   {
+   "title": "Finance Project Team - International Regulatory Business Analyst - Associate",
+   "location": "LONDON, United Kingdom",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796609",
+   "posted": "2026-12-02",
+   "description": "Join JPMorgan Chase to build your career in a culture that values innovation, creativity, and excellence.",
+   "firm": "J.P. Morgan",
+   "firmId": "j-p-morgan",
+   "category": "Banques",
+   "tier": 1,
+   "ats": "oracle",
+   "city": "London",
+   "id": "caaeda8d012b",
+   "firstSeen": "2026-12-03",
+   "startHints": []
+  },
+  {
    "title": "Fund Servicing Analyst",
    "location": "EDINBURGH, MIDLOTHIAN, United Kingdom",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804447",
@@ -64,22 +96,6 @@
    "city": "London",
    "id": "0744ee5d30fc",
    "firstSeen": "2026-12-01",
-   "startHints": []
-  },
-  {
-   "title": "Investment Banking - Investment Grade Finance - Analyst",
-   "location": "NY, United States",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813271",
-   "posted": "2026-12-01",
-   "description": "We are seeking an experienced Analyst to join our industry-leading Investment Grade Finance team.",
-   "firm": "J.P. Morgan",
-   "firmId": "j-p-morgan",
-   "category": "Banques",
-   "tier": 1,
-   "ats": "oracle",
-   "city": "New York",
-   "id": "5ec934de7244",
-   "firstSeen": "2026-12-02",
    "startHints": []
   },
   {
