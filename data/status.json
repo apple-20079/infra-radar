@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "tiers": [
   1
  ],
@@ -49,9 +49,9 @@
    "sources": [
     "oracle:jpmc.fa.oraclecloud.com/CX_1001"
    ],
-   "matched": 6,
+   "matched": 7,
    "errors": [],
-   "total": 321
+   "total": 312
   },
   "morgan-stanley": {
    "name": "Morgan Stanley",
@@ -467,7 +467,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 5
+   "total": 6
   },
   "global-infrastructure-partners-blackrock": {
    "name": "Global Infrastructure Partners — BlackRock",

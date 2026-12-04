@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-03T07:46:40Z",
- "count": 19,
+ "generated": "2026-12-04T06:28:04Z",
+ "count": 20,
  "jobs": [
   {
    "title": "2027 Asset Management Investments - Equities - Analyst Training Program - London",
@@ -32,6 +32,38 @@
    "city": "New York",
    "id": "74cd960a6bdc",
    "firstSeen": "2026-11-23",
+   "startHints": []
+  },
+  {
+   "title": "2027 Focused Analytics Solutions Team (FAST) Intern Associate Program – Analytics Solutions",
+   "location": "Columbus, OH, United States | New York, NY, United States | Plano, TX, United States | Wilmington, DE, United States",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774454",
+   "posted": "2026-12-03",
+   "description": "Lead CCB analytics projects, delivering AI/ML-driven insights that improve decisions and experiences at scale.",
+   "firm": "J.P. Morgan",
+   "firmId": "j-p-morgan",
+   "category": "Banques",
+   "tier": 1,
+   "ats": "oracle",
+   "city": "New York",
+   "id": "06dc21b50d7a",
+   "firstSeen": "2026-12-04",
+   "startHints": []
+  },
+  {
+   "title": "2027 Global Corporate Banking - Mid-Cap - Off-Cycle Internship Program – Paris",
+   "location": "Paris, Paris, France",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210742431",
+   "posted": "2026-12-03",
+   "description": "Spend your internship alongside the top professionals in the business to come up with solutions that shape the global economy",
+   "firm": "J.P. Morgan",
+   "firmId": "j-p-morgan",
+   "category": "Banques",
+   "tier": 1,
+   "ats": "oracle",
+   "city": "Paris",
+   "id": "c0f1b44876d0",
+   "firstSeen": "2026-12-04",
    "startHints": []
   },
   {
@@ -80,22 +112,6 @@
    "city": "London",
    "id": "caaeda8d012b",
    "firstSeen": "2026-12-03",
-   "startHints": []
-  },
-  {
-   "title": "Fund Servicing Analyst",
-   "location": "EDINBURGH, MIDLOTHIAN, United Kingdom",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804447",
-   "posted": "2026-11-30",
-   "description": "Join us as a Fund Accounting Operations Specialist and ensure high quality Net Asset Value delivery.",
-   "firm": "J.P. Morgan",
-   "firmId": "j-p-morgan",
-   "category": "Banques",
-   "tier": 1,
-   "ats": "oracle",
-   "city": "London",
-   "id": "0744ee5d30fc",
-   "firstSeen": "2026-12-01",
    "startHints": []
   },
   {
