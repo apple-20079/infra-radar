@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04T06:28:04Z",
- "count": 20,
+ "generated": "2026-12-05T06:21:00Z",
+ "count": 21,
  "jobs": [
   {
    "title": "2027 Asset Management Investments - Equities - Analyst Training Program - London",
@@ -83,19 +83,19 @@
    "startHints": []
   },
   {
-   "title": "CIB Sponsorships and Tickets Analyst",
-   "location": "New York, NY, United States",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810499",
-   "posted": "2026-12-01",
-   "description": "Shape client experiences through strategic sponsorships and ticketed entertainment across North America.",
+   "title": "Asset Servicing - Corporate Action Analyst",
+   "location": "BOURNEMOUTH, DORSET, United Kingdom",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794875",
+   "posted": "2026-12-04",
+   "description": "Support end-to-end corporate action processing, reconciliations, and risk-controlled client service across multiple markets.",
    "firm": "J.P. Morgan",
    "firmId": "j-p-morgan",
    "category": "Banques",
    "tier": 1,
    "ats": "oracle",
-   "city": "New York",
-   "id": "a25474bcfe10",
-   "firstSeen": "2026-12-02",
+   "city": "London",
+   "id": "5c8697e0ba3d",
+   "firstSeen": "2026-12-05",
    "startHints": []
   },
   {
@@ -112,6 +112,22 @@
    "city": "London",
    "id": "caaeda8d012b",
    "firstSeen": "2026-12-03",
+   "startHints": []
+  },
+  {
+   "title": "Trade Lifecycle Analyst/Associate",
+   "location": "BOURNEMOUTH, DORSET, United Kingdom",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805424",
+   "posted": "2026-12-04",
+   "description": "Join JPMorganChase as a Trade Lifecycle Analyst to manage cash movements, funding, and drive process improvements across assets.",
+   "firm": "J.P. Morgan",
+   "firmId": "j-p-morgan",
+   "category": "Banques",
+   "tier": 1,
+   "ats": "oracle",
+   "city": "London",
+   "id": "09b695f0e5c9",
+   "firstSeen": "2026-12-05",
    "startHints": []
   },
   {
