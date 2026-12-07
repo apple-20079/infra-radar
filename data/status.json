@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "tiers": [
   1
  ],
@@ -51,7 +51,7 @@
    ],
    "matched": 8,
    "errors": [],
-   "total": 312
+   "total": 316
   },
   "morgan-stanley": {
    "name": "Morgan Stanley",
@@ -154,7 +154,7 @@
    ],
    "matched": 4,
    "errors": [],
-   "total": 164
+   "total": 162
   },
   "evercore": {
    "name": "Evercore",
@@ -212,10 +212,16 @@
   },
   "houlihan-lokey": {
    "name": "Houlihan Lokey",
-   "sources": [],
+   "sources": [
+    "workday:hl.wd1.myworkdayjobs.com/Campus",
+    "workday:hl.wd1.myworkdayjobs.com/Lateral",
+    "workday:hl.wd1.myworkdayjobs.com/Corporate"
+   ],
    "matched": 0,
    "errors": [
-    "aucune source trouvée"
+    "workday:hl.wd1.myworkdayjobs.com/Campus: HTTPError 429 Client Error: Too Many Requests for url: https://hl.wd1.myworkdayjobs.com/wday/cxs/hl/Campus/jobs",
+    "workday:hl.wd1.myworkdayjobs.com/Lateral: HTTPError 429 Client Error: Too Many Requests for url: https://hl.wd1.myworkdayjobs.com/wday/cxs/hl/Lateral/jobs",
+    "workday:hl.wd1.myworkdayjobs.com/Corporate: HTTPError 429 Client Error: Too Many Requests for url: https://hl.wd1.myworkdayjobs.com/wday/cxs/hl/Corporate/jobs"
    ]
   },
   "messier-associes": {
@@ -223,7 +229,7 @@
    "sources": [],
    "matched": 0,
    "errors": [
-    "aucune source trouvée (logiciel repéré : erreur: ConnectionError)"
+    "aucune source trouvée (logiciel repéré : erreur: SSLError)"
    ]
   },
   "zaoui-co": {
@@ -394,10 +400,9 @@
    "sources": [
     "workday:blueowl.wd1.myworkdayjobs.com/blueowl"
    ],
-   "matched": 0,
-   "errors": [
-    "workday:blueowl.wd1.myworkdayjobs.com/blueowl: HTTPError 429 Client Error: Too Many Requests for url: https://blueowl.wd1.myworkdayjobs.com/wday/cxs/blueowl/blueowl/jobs"
-   ]
+   "matched": 2,
+   "errors": [],
+   "total": 49
   },
   "hps-investment-partners": {
    "name": "HPS Investment Partners",
