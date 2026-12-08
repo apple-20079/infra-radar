@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "tiers": [
   1
  ],
@@ -49,9 +49,9 @@
    "sources": [
     "oracle:jpmc.fa.oraclecloud.com/CX_1001"
    ],
-   "matched": 8,
+   "matched": 7,
    "errors": [],
-   "total": 316
+   "total": 299
   },
   "morgan-stanley": {
    "name": "Morgan Stanley",
@@ -308,7 +308,7 @@
    ],
    "matched": 4,
    "errors": [],
-   "total": 128
+   "total": 127
   },
   "apollo-global-management": {
    "name": "Apollo Global Management",
@@ -400,9 +400,10 @@
    "sources": [
     "workday:blueowl.wd1.myworkdayjobs.com/blueowl"
    ],
-   "matched": 2,
-   "errors": [],
-   "total": 49
+   "matched": 0,
+   "errors": [
+    "workday:blueowl.wd1.myworkdayjobs.com/blueowl: HTTPError 429 Client Error: Too Many Requests for url: https://blueowl.wd1.myworkdayjobs.com/wday/cxs/blueowl/blueowl/jobs"
+   ]
   },
   "hps-investment-partners": {
    "name": "HPS Investment Partners",
@@ -411,7 +412,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 1
+   "total": 2
   },
   "oaktree-capital-management": {
    "name": "Oaktree Capital Management",
@@ -613,7 +614,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 28
+   "total": 27
   },
   "psp-investments": {
    "name": "PSP Investments",
