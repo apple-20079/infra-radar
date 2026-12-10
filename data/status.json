@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "tiers": [
   1
  ],
@@ -49,10 +49,9 @@
    "sources": [
     "oracle:jpmc.fa.oraclecloud.com/CX_1001"
    ],
-   "matched": 0,
-   "errors": [
-    "oracle:jpmc.fa.oraclecloud.com/CX_1001: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
-   ]
+   "matched": 7,
+   "errors": [],
+   "total": 327
   },
   "morgan-stanley": {
    "name": "Morgan Stanley",
@@ -155,7 +154,7 @@
    ],
    "matched": 4,
    "errors": [],
-   "total": 162
+   "total": 160
   },
   "evercore": {
    "name": "Evercore",
@@ -170,10 +169,9 @@
    "sources": [
     "workday:pjtpartners.wd1.myworkdayjobs.com/Careers"
    ],
-   "matched": 0,
-   "errors": [
-    "workday:pjtpartners.wd1.myworkdayjobs.com/Careers: HTTPError 429 Client Error: Too Many Requests for url: https://pjtpartners.wd1.myworkdayjobs.com/wday/cxs/pjtpartners/Careers/jobs"
-   ]
+   "matched": 7,
+   "errors": [],
+   "total": 43
   },
   "moelis-company": {
    "name": "Moelis & Company",
@@ -309,7 +307,7 @@
    ],
    "matched": 4,
    "errors": [],
-   "total": 126
+   "total": 125
   },
   "apollo-global-management": {
    "name": "Apollo Global Management",
@@ -615,7 +613,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 27
+   "total": 28
   },
   "psp-investments": {
    "name": "PSP Investments",
