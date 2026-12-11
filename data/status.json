@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "tiers": [
   1
  ],
@@ -49,9 +49,9 @@
    "sources": [
     "oracle:jpmc.fa.oraclecloud.com/CX_1001"
    ],
-   "matched": 7,
+   "matched": 6,
    "errors": [],
-   "total": 327
+   "total": 317
   },
   "morgan-stanley": {
    "name": "Morgan Stanley",
@@ -154,7 +154,7 @@
    ],
    "matched": 4,
    "errors": [],
-   "total": 160
+   "total": 154
   },
   "evercore": {
    "name": "Evercore",
@@ -169,9 +169,10 @@
    "sources": [
     "workday:pjtpartners.wd1.myworkdayjobs.com/Careers"
    ],
-   "matched": 7,
-   "errors": [],
-   "total": 43
+   "matched": 0,
+   "errors": [
+    "workday:pjtpartners.wd1.myworkdayjobs.com/Careers: HTTPError 429 Client Error: Too Many Requests for url: https://pjtpartners.wd1.myworkdayjobs.com/wday/cxs/pjtpartners/Careers/jobs"
+   ]
   },
   "moelis-company": {
    "name": "Moelis & Company",
@@ -613,7 +614,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 28
+   "total": 22
   },
   "psp-investments": {
    "name": "PSP Investments",
