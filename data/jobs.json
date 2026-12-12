@@ -1,7 +1,23 @@
 {
- "generated": "2026-12-11T07:05:15Z",
- "count": 19,
+ "generated": "2026-12-12T06:49:42Z",
+ "count": 21,
  "jobs": [
+  {
+   "title": "2027 Asset Management Investments - Equities - Analyst Training Program - London",
+   "location": "LONDON, LONDON, United Kingdom",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811189",
+   "posted": "2026-11-23",
+   "description": "Please note that this opportunity is specifically within the Equities – IEG team within Asset Management.",
+   "firm": "J.P. Morgan",
+   "firmId": "j-p-morgan",
+   "category": "Banques",
+   "tier": 1,
+   "ats": "oracle",
+   "city": "London",
+   "id": "012faf2dcac2",
+   "firstSeen": "2026-12-12",
+   "startHints": []
+  },
   {
    "title": "2027 Chase Leadership Development Program — Full-Time Analyst (Winter Cohort) Consumer & Community Banking Consumer Bank Financial Product Focused - (NY Metro & Columbus)",
    "location": "New York, NY, United States | Columbus, OH, United States",
@@ -48,6 +64,22 @@
    "city": "New York",
    "id": "06dc21b50d7a",
    "firstSeen": "2026-12-10",
+   "startHints": []
+  },
+  {
+   "title": "Finance & Business Management - United States - 2027 ReEntry Program",
+   "location": "New York, NY, United States | Chicago, IL, United States | Jersey City, NJ, United States | Plano, TX, United States",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809512",
+   "posted": "2026-12-11",
+   "description": "Relaunch your career with our Global ReEntry Program",
+   "firm": "J.P. Morgan",
+   "firmId": "j-p-morgan",
+   "category": "Banques",
+   "tier": 1,
+   "ats": "oracle",
+   "city": "New York",
+   "id": "dc33fb99597a",
+   "firstSeen": "2026-12-12",
    "startHints": []
   },
   {

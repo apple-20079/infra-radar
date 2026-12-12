@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "tiers": [
   1
  ],
@@ -49,9 +49,9 @@
    "sources": [
     "oracle:jpmc.fa.oraclecloud.com/CX_1001"
    ],
-   "matched": 6,
+   "matched": 8,
    "errors": [],
-   "total": 317
+   "total": 321
   },
   "morgan-stanley": {
    "name": "Morgan Stanley",
@@ -154,7 +154,7 @@
    ],
    "matched": 4,
    "errors": [],
-   "total": 154
+   "total": 152
   },
   "evercore": {
    "name": "Evercore",
@@ -308,7 +308,7 @@
    ],
    "matched": 4,
    "errors": [],
-   "total": 125
+   "total": 124
   },
   "apollo-global-management": {
    "name": "Apollo Global Management",
@@ -343,7 +343,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 18
+   "total": 19
   },
   "brookfield-asset-management": {
    "name": "Brookfield Asset Management",
@@ -498,7 +498,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 4
+   "total": 5
   },
   "vauban-infrastructure-partners": {
    "name": "Vauban Infrastructure Partners",
@@ -614,7 +614,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 22
+   "total": 26
   },
   "psp-investments": {
    "name": "PSP Investments",
