@@ -1,5 +1,5 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "tiers": [
   1
  ],
@@ -51,7 +51,7 @@
    ],
    "matched": 8,
    "errors": [],
-   "total": 323
+   "total": 319
   },
   "morgan-stanley": {
    "name": "Morgan Stanley",
@@ -130,7 +130,7 @@
    ],
    "matched": 9,
    "errors": [],
-   "total": 95,
+   "total": 91,
    "sample": [
     "2027 Global Advisory Long Term Internship - Singapore",
     "Global Advisory - Spain - Madrid - Graduate 2027",
@@ -308,7 +308,7 @@
    ],
    "matched": 4,
    "errors": [],
-   "total": 124
+   "total": 125
   },
   "apollo-global-management": {
    "name": "Apollo Global Management",
