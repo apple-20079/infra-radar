@@ -49,9 +49,9 @@
    "sources": [
     "oracle:jpmc.fa.oraclecloud.com/CX_1001"
    ],
-   "matched": 7,
+   "matched": 8,
    "errors": [],
-   "total": 322
+   "total": 306
   },
   "morgan-stanley": {
    "name": "Morgan Stanley",
@@ -614,7 +614,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 33
+   "total": 37
   },
   "psp-investments": {
    "name": "PSP Investments",

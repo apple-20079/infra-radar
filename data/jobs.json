@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T01:40:40Z",
- "count": 20,
+ "generated": "2026-12-16T16:12:10Z",
+ "count": 21,
  "jobs": [
   {
    "title": "2027 Focused Analytics Solutions Team (FAST) Intern Associate Program – Analytics Solutions",
@@ -16,6 +16,22 @@
    "city": "New York",
    "id": "06dc21b50d7a",
    "firstSeen": "2026-12-10",
+   "startHints": []
+  },
+  {
+   "title": "APAC Early Careers Servicing, Associate",
+   "location": "Hong Kong",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817766",
+   "posted": "2026-12-16",
+   "description": "Support early careers recruiting operations and internship programs, delivering a consistent experience for candidates and recruiters.",
+   "firm": "J.P. Morgan",
+   "firmId": "j-p-morgan",
+   "category": "Banques",
+   "tier": 1,
+   "ats": "oracle",
+   "city": "Hong Kong",
+   "id": "77dfd7ee3bee",
+   "firstSeen": "2026-12-16",
    "startHints": []
   },
   {
