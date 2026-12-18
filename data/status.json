@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "tiers": [
   1
  ],
@@ -131,20 +131,20 @@
    ],
    "matched": 9,
    "errors": [],
-   "total": 95,
+   "total": 97,
    "sample": [
     "2027 Global Advisory Long Term Internship - Singapore",
     "Global Advisory - Spain - Madrid - Graduate 2027",
     "2027 Global Advisory Summer Internship Programme - Hong Kong",
     "Global Advisory - Spain - Madrid - Long Term Internship (6 months starting January or July 2027)",
+    "UAE – Dubai – Financing Solutions & Restructuring – Long-term Internship",
     "Leveraged Finance 2027 Summer Analyst Programme - London",
     "Germany - Frankfurt - Global Financing Solutions and Restructuring & Liability Management - Autumn Internship 2027",
     "Germany - Frankfurt - M&A and Strategic Advisory - Autumn Internship 2027",
     "Germany - Frankfurt - Global Financing Solutions and Restructuring & Liability Management - Spring Internship 2027",
     "Germany – Frankfurt – Global Markets Solutions – ECM – Summer Internship 2027",
     "US 2028 Global Advisory Summer Analyst - Global Markets Solutions, New York",
-    "US Global Advisory | 2027 Sophomore Leadership Program",
-    "2027 UK Global Advisory Off-Cycle Internship"
+    "US Global Advisory | 2027 Sophomore Leadership Program"
    ]
   },
   "lazard": {
@@ -155,7 +155,7 @@
    ],
    "matched": 4,
    "errors": [],
-   "total": 150
+   "total": 144
   },
   "evercore": {
    "name": "Evercore",
@@ -615,7 +615,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 39
+   "total": 36
   },
   "psp-investments": {
    "name": "PSP Investments",
