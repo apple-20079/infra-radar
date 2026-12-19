@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "tiers": [
   1
  ],
@@ -49,10 +49,9 @@
    "sources": [
     "oracle:jpmc.fa.oraclecloud.com/CX_1001"
    ],
-   "matched": 0,
-   "errors": [
-    "oracle:jpmc.fa.oraclecloud.com/CX_1001: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
-   ]
+   "matched": 10,
+   "errors": [],
+   "total": 315
   },
   "morgan-stanley": {
    "name": "Morgan Stanley",
@@ -131,7 +130,7 @@
    ],
    "matched": 9,
    "errors": [],
-   "total": 97,
+   "total": 92,
    "sample": [
     "2027 Global Advisory Long Term Internship - Singapore",
     "Global Advisory - Spain - Madrid - Graduate 2027",
@@ -309,7 +308,7 @@
    ],
    "matched": 4,
    "errors": [],
-   "total": 119
+   "total": 121
   },
   "apollo-global-management": {
    "name": "Apollo Global Management",
@@ -499,7 +498,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 5
+   "total": 4
   },
   "vauban-infrastructure-partners": {
    "name": "Vauban Infrastructure Partners",
@@ -615,7 +614,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 36
+   "total": 39
   },
   "psp-investments": {
    "name": "PSP Investments",
