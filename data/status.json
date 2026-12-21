@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "tiers": [
   1
  ],
@@ -51,7 +51,7 @@
    ],
    "matched": 10,
    "errors": [],
-   "total": 315
+   "total": 295
   },
   "morgan-stanley": {
    "name": "Morgan Stanley",
@@ -130,20 +130,20 @@
    ],
    "matched": 9,
    "errors": [],
-   "total": 95,
+   "total": 97,
    "sample": [
     "2027 Global Advisory Long Term Internship - Singapore",
     "Global Advisory - Spain - Madrid - Graduate 2027",
     "2027 Global Advisory Summer Internship Programme - Hong Kong",
     "Global Advisory - Spain - Madrid - Long Term Internship (6 months starting January or July 2027)",
     "UAE – Dubai – Financing Solutions & Restructuring – Long-term Internship",
+    "US 2028 Global Advisory Summer Analyst Program - Healthcare",
     "Leveraged Finance 2027 Summer Analyst Programme - London",
     "Germany - Frankfurt - Global Financing Solutions and Restructuring & Liability Management - Autumn Internship 2027",
     "Germany - Frankfurt - M&A and Strategic Advisory - Autumn Internship 2027",
     "Germany - Frankfurt - Global Financing Solutions and Restructuring & Liability Management - Spring Internship 2027",
     "Germany – Frankfurt – Global Markets Solutions – ECM – Summer Internship 2027",
-    "US 2028 Global Advisory Summer Analyst - Global Markets Solutions, New York",
-    "US Global Advisory | 2027 Sophomore Leadership Program"
+    "US 2028 Global Advisory Summer Analyst - Global Markets Solutions, New York"
    ]
   },
   "lazard": {
@@ -154,7 +154,7 @@
    ],
    "matched": 4,
    "errors": [],
-   "total": 144
+   "total": 142
   },
   "evercore": {
    "name": "Evercore",
@@ -308,7 +308,7 @@
    ],
    "matched": 4,
    "errors": [],
-   "total": 121
+   "total": 122
   },
   "apollo-global-management": {
    "name": "Apollo Global Management",
