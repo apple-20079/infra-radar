@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "tiers": [
   1
  ],
@@ -51,7 +51,7 @@
    ],
    "matched": 10,
    "errors": [],
-   "total": 295
+   "total": 285
   },
   "morgan-stanley": {
    "name": "Morgan Stanley",
@@ -130,7 +130,7 @@
    ],
    "matched": 9,
    "errors": [],
-   "total": 97,
+   "total": 94,
    "sample": [
     "2027 Global Advisory Long Term Internship - Singapore",
     "Global Advisory - Spain - Madrid - Graduate 2027",
@@ -154,7 +154,7 @@
    ],
    "matched": 4,
    "errors": [],
-   "total": 142
+   "total": 128
   },
   "evercore": {
    "name": "Evercore",
@@ -308,7 +308,7 @@
    ],
    "matched": 4,
    "errors": [],
-   "total": 122
+   "total": 125
   },
   "apollo-global-management": {
    "name": "Apollo Global Management",
@@ -439,7 +439,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 1
+   "total": 0
   },
   "infravia-capital-partners": {
    "name": "InfraVia Capital Partners",
@@ -498,7 +498,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 4
+   "total": 5
   },
   "vauban-infrastructure-partners": {
    "name": "Vauban Infrastructure Partners",
@@ -614,7 +614,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 39
+   "total": 45
   },
   "psp-investments": {
    "name": "PSP Investments",
