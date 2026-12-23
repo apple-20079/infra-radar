@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T12:53:37Z",
- "count": 23,
+ "generated": "2026-12-23T12:34:10Z",
+ "count": 25,
  "jobs": [
   {
    "title": "2027 Focused Analytics Solutions Team (FAST) Intern Associate Program – Analytics Solutions",
@@ -48,6 +48,38 @@
    "city": "Hong Kong",
    "id": "95a177cd79b7",
    "firstSeen": "2026-12-19",
+   "startHints": []
+  },
+  {
+   "title": "Asset Management - Private Equity Secondaries - Program Analyst",
+   "location": "New York, NY, United States",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819339",
+   "posted": "2026-12-22",
+   "description": "As an Analyst in the Private Equity Secondary Group, you will engage broadly in various areas of private equity, but primarily focus on secondaries and contribute to all aspects of the secondary deal proces",
+   "firm": "J.P. Morgan",
+   "firmId": "j-p-morgan",
+   "category": "Banques",
+   "tier": 1,
+   "ats": "oracle",
+   "city": "New York",
+   "id": "93a23e32df0e",
+   "firstSeen": "2026-12-23",
+   "startHints": []
+  },
+  {
+   "title": "Asset Management Portfolio Management Program Analyst (Equities)",
+   "location": "New York, NY, United States",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782862",
+   "posted": "2026-12-22",
+   "description": "The US Equities Portfolio Management team is hiring a Program Analyst in New York, NY.",
+   "firm": "J.P. Morgan",
+   "firmId": "j-p-morgan",
+   "category": "Banques",
+   "tier": 1,
+   "ats": "oracle",
+   "city": "New York",
+   "id": "6f7396cdb01e",
+   "firstSeen": "2026-12-23",
    "startHints": []
   },
   {
@@ -211,6 +243,24 @@
    "startHints": []
   },
   {
+   "title": "Portfolio Analyst - Infrastructure",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6304105004",
+   "posted": "2026-12-22",
+   "description": "<div class=\"content-intro\"><p><strong>COMPANY OVERVIEW</strong></p> <p>KKR is a leading global investment firm that offers alternative asset management as well as capital markets and insurance solutions. KKR aims to generate attractive investment returns by following a patient and disciplined investment approach, employing world-class people, and supporting growth in its portfolio companies and communities. KKR sponsors investment funds that invest in private equity, credit and real assets and has strategic partners that manage hedge funds. KKR’s insurance subsidiaries offer retirement, life and reinsurance products under the management of Global Atlantic Financial Group. References to KKR’s investments may include the activities of its sponsored funds and insurance subsidiaries.</p></div><p><strong>APPLICATION CLOSE -&nbsp;</strong>Applications will close Sunday, 17 January 2027.&nbsp;</p> <p><strong>POSITION OVERVIEW&nbsp;</strong></p> <p>KKR is seeking to hire a Portfolio Management Analyst for its Infrastructure Equity portfolio team, based in London. The Portfolio team was founded in 2023 and is embedded within the deal team, partnering day-to-day on portfolio analysis and transaction workstreams across KKR’s portfolio companies. As the AUM continues to accelerate and the investment portfolio expands, the team is looking to further scale and build-out wider coverage for its European Infrastructure portfolio.</p> <p><strong>RESPONSIBILITIES </strong></p> <p>Responsibilities include but are not limited to:</p> <ul> <li>Track and analyse Portfolio Company performance through the investment cycle; synthesise KPI and financial trends to provide portfolio insights to internal and external stakeholders</li> <li>Maintain ongoing dialogue with Portfolio Company management t",
+   "firm": "KKR",
+   "firmId": "kkr",
+   "category": "PE large cap",
+   "tier": 1,
+   "ats": "greenhouse",
+   "city": "London",
+   "id": "9fec32217fd4",
+   "firstSeen": "2026-12-23",
+   "startHints": [
+    "January 2027"
+   ]
+  },
+  {
    "title": "Portfolio Construction & Asset Allocation Analyst / Associate (Private Market)",
    "location": "New York, New York, United States",
    "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6256172004",
@@ -224,22 +274,6 @@
    "city": "New York",
    "id": "9763e47dd986",
    "firstSeen": "2026-11-20",
-   "startHints": []
-  },
-  {
-   "title": "Analyst - Financial Institutions Group",
-   "location": "New York, United States",
-   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6564",
-   "posted": "2026-11-18",
-   "description": "",
-   "firm": "Lazard",
-   "firmId": "lazard",
-   "category": "Boutiques M&A",
-   "tier": 1,
-   "ats": "oracle",
-   "city": "New York",
-   "id": "a72247994833",
-   "firstSeen": "2026-11-19",
    "startHints": []
   },
   {
