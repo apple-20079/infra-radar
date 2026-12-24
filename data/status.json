@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "tiers": [
   1
  ],
@@ -49,9 +49,10 @@
    "sources": [
     "oracle:jpmc.fa.oraclecloud.com/CX_1001"
    ],
-   "matched": 12,
-   "errors": [],
-   "total": 317
+   "matched": 0,
+   "errors": [
+    "oracle:jpmc.fa.oraclecloud.com/CX_1001: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
+   ]
   },
   "morgan-stanley": {
    "name": "Morgan Stanley",
@@ -229,7 +230,7 @@
    "sources": [],
    "matched": 0,
    "errors": [
-    "aucune source trouvée (logiciel repéré : erreur: SSLError)"
+    "aucune source trouvée"
    ]
   },
   "zaoui-co": {
@@ -247,7 +248,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 2
+   "total": 1
   },
   "marathon-capital": {
    "name": "Marathon Capital",
@@ -308,7 +309,7 @@
    ],
    "matched": 5,
    "errors": [],
-   "total": 127
+   "total": 126
   },
   "apollo-global-management": {
    "name": "Apollo Global Management",
@@ -498,7 +499,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 5
+   "total": 6
   },
   "vauban-infrastructure-partners": {
    "name": "Vauban Infrastructure Partners",
