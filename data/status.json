@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "tiers": [
   1
  ],
@@ -49,9 +49,9 @@
    "sources": [
     "oracle:jpmc.fa.oraclecloud.com/CX_1001"
    ],
-   "matched": 10,
+   "matched": 11,
    "errors": [],
-   "total": 326
+   "total": 311
   },
   "morgan-stanley": {
    "name": "Morgan Stanley",
@@ -130,7 +130,7 @@
    ],
    "matched": 9,
    "errors": [],
-   "total": 97,
+   "total": 99,
    "sample": [
     "2027 Global Advisory Long Term Internship - Singapore",
     "Global Advisory - Spain - Madrid - Graduate 2027",
@@ -343,7 +343,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 21
+   "total": 22
   },
   "brookfield-asset-management": {
    "name": "Brookfield Asset Management",

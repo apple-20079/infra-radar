@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T11:57:57Z",
- "count": 23,
+ "generated": "2026-12-28T14:42:09Z",
+ "count": 24,
  "jobs": [
   {
    "title": "2027 Focused Analytics Solutions Team (FAST) Intern Associate Program – Analytics Solutions",
@@ -16,6 +16,22 @@
    "city": "New York",
    "id": "06dc21b50d7a",
    "firstSeen": "2026-12-27",
+   "startHints": []
+  },
+  {
+   "title": "2028 Global Investment Banking Sophomore Analyst Program - Latin America Advisory",
+   "location": "New York, NY, United States",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815231",
+   "posted": "2026-12-28",
+   "description": "Spend your summer alongside industry-leading professionals who contribute to high-profile transactions and drive growth globally.",
+   "firm": "J.P. Morgan",
+   "firmId": "j-p-morgan",
+   "category": "Banques",
+   "tier": 1,
+   "ats": "oracle",
+   "city": "New York",
+   "id": "fdd7f1f1f275",
+   "firstSeen": "2026-12-28",
    "startHints": []
   },
   {
