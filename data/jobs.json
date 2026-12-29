@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:42:09Z",
- "count": 24,
+ "generated": "2026-12-29T13:48:52Z",
+ "count": 23,
  "jobs": [
   {
    "title": "2027 Focused Analytics Solutions Team (FAST) Intern Associate Program – Analytics Solutions",
@@ -111,22 +111,6 @@
    "ats": "oracle",
    "city": "London",
    "id": "1e97b74e95e7",
-   "firstSeen": "2026-12-27",
-   "startHints": []
-  },
-  {
-   "title": "Finance Project Team - International Regulatory Business Analyst - Associate",
-   "location": "LONDON, United Kingdom",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796609",
-   "posted": "2026-12-02",
-   "description": "Join JPMorgan Chase to build your career in a culture that values innovation, creativity, and excellence.",
-   "firm": "J.P. Morgan",
-   "firmId": "j-p-morgan",
-   "category": "Banques",
-   "tier": 1,
-   "ats": "oracle",
-   "city": "London",
-   "id": "caaeda8d012b",
    "firstSeen": "2026-12-27",
    "startHints": []
   },
