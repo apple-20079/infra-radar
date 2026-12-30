@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "tiers": [
   1
  ],
@@ -51,7 +51,7 @@
    ],
    "matched": 10,
    "errors": [],
-   "total": 312
+   "total": 300
   },
   "morgan-stanley": {
    "name": "Morgan Stanley",
@@ -180,9 +180,8 @@
     "workday:moelis.wd1.myworkdayjobs.com/Experienced-Hires"
    ],
    "matched": 0,
-   "errors": [
-    "workday:moelis.wd1.myworkdayjobs.com/Experienced-Hires: HTTPError 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.com/wday/cxs/moelis/Experienced-Hires/jobs"
-   ]
+   "errors": [],
+   "total": 21
   },
   "centerview-partners": {
    "name": "Centerview Partners",
