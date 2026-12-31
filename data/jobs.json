@@ -1,23 +1,7 @@
 {
- "generated": "2026-12-30T13:01:08Z",
+ "generated": "2026-12-31T13:21:06Z",
  "count": 23,
  "jobs": [
-  {
-   "title": "2027 Focused Analytics Solutions Team (FAST) Intern Associate Program – Analytics Solutions",
-   "location": "Columbus, OH, United States | New York, NY, United States | Plano, TX, United States | Wilmington, DE, United States",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774454",
-   "posted": "2026-12-03",
-   "description": "Lead CCB analytics projects, delivering AI/ML-driven insights that improve decisions and experiences at scale.",
-   "firm": "J.P. Morgan",
-   "firmId": "j-p-morgan",
-   "category": "Banques",
-   "tier": 1,
-   "ats": "oracle",
-   "city": "New York",
-   "id": "06dc21b50d7a",
-   "firstSeen": "2026-12-27",
-   "startHints": []
-  },
   {
    "title": "2028 Global Investment Banking Sophomore Analyst Program - Latin America Advisory",
    "location": "New York, NY, United States",
@@ -115,6 +99,22 @@
    "startHints": []
   },
   {
+   "title": "Finance Project Team - International Regulatory Business Analyst - Associate",
+   "location": "LONDON, United Kingdom",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796609",
+   "posted": "2026-12-02",
+   "description": "Join JPMorgan Chase to build your career in a culture that values innovation, creativity, and excellence.",
+   "firm": "J.P. Morgan",
+   "firmId": "j-p-morgan",
+   "category": "Banques",
+   "tier": 1,
+   "ats": "oracle",
+   "city": "London",
+   "id": "caaeda8d012b",
+   "firstSeen": "2026-12-31",
+   "startHints": []
+  },
+  {
    "title": "Global Investment Banking- Corporate Finance Advisory- Analyst/ Associate (Japanese Speaking)",
    "location": "Hong Kong",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795726",
@@ -131,6 +131,22 @@
    "startHints": []
   },
   {
+   "title": "Investment Banking - Capital Markets - Junior Analyst",
+   "location": "New York, NY, United States",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820542",
+   "posted": "2026-12-30",
+   "description": "We are looking for a dynamic Junior Analyst to join our Capital Markets Advisory team.",
+   "firm": "J.P. Morgan",
+   "firmId": "j-p-morgan",
+   "category": "Banques",
+   "tier": 1,
+   "ats": "oracle",
+   "city": "New York",
+   "id": "9dc5eb113656",
+   "firstSeen": "2026-12-31",
+   "startHints": []
+  },
+  {
    "title": "Model Performance Analyst",
    "location": "LONDON, LONDON, United Kingdom",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820298",
@@ -144,22 +160,6 @@
    "city": "London",
    "id": "a2de75d4cb99",
    "firstSeen": "2026-12-30",
-   "startHints": []
-  },
-  {
-   "title": "Public Finance – Real Estate Infrastructure Development Team - Analyst",
-   "location": "New York, NY, United States",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818470",
-   "posted": "2026-12-18",
-   "description": "We are looking for an Analyst to join our Public Finance Reals Estate Infrastructure Development Team.",
-   "firm": "J.P. Morgan",
-   "firmId": "j-p-morgan",
-   "category": "Banques",
-   "tier": 1,
-   "ats": "oracle",
-   "city": "New York",
-   "id": "98fac03f3d88",
-   "firstSeen": "2026-12-27",
    "startHints": []
   },
   {
