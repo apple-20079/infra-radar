@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "tiers": [
   1
  ],
@@ -49,9 +49,9 @@
    "sources": [
     "oracle:jpmc.fa.oraclecloud.com/CX_1001"
    ],
-   "matched": 10,
+   "matched": 11,
    "errors": [],
-   "total": 311
+   "total": 317
   },
   "morgan-stanley": {
    "name": "Morgan Stanley",
@@ -229,7 +229,7 @@
    "sources": [],
    "matched": 0,
    "errors": [
-    "aucune source trouvée"
+    "aucune source trouvée (logiciel repéré : erreur: ConnectionError)"
    ]
   },
   "zaoui-co": {
@@ -614,7 +614,7 @@
    ],
    "matched": 0,
    "errors": [],
-   "total": 46
+   "total": 45
   },
   "psp-investments": {
    "name": "PSP Investments",

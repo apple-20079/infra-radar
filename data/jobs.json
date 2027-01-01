@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T13:21:06Z",
- "count": 23,
+ "generated": "2027-01-01T14:05:20Z",
+ "count": 24,
  "jobs": [
   {
    "title": "2028 Global Investment Banking Sophomore Analyst Program - Latin America Advisory",
@@ -144,6 +144,22 @@
    "city": "New York",
    "id": "9dc5eb113656",
    "firstSeen": "2026-12-31",
+   "startHints": []
+  },
+  {
+   "title": "Margin & Collateral Analyst",
+   "location": "Brooklyn, NY, United States",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813381",
+   "posted": "2026-12-31",
+   "description": "Provide daily operational and control support for secured lending and OTC derivative collateral requirements, including collateral monitoring, margin calls, regulatory reviews, exception management, and system implementation activities.",
+   "firm": "J.P. Morgan",
+   "firmId": "j-p-morgan",
+   "category": "Banques",
+   "tier": 1,
+   "ats": "oracle",
+   "city": "New York",
+   "id": "f6b7e7c77469",
+   "firstSeen": "2027-01-01",
    "startHints": []
   },
   {
